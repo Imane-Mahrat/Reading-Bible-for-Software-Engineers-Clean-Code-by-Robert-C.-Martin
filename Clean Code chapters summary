@@ -1,0 +1,19 @@
+Here's my summary of the selected chapters from Clean Code by Robert C. Martin:
+
+Chapter 2: Meaningful Names
+
+Good variable and function names are essential for clean code. Instead of using vague names like `d` or `temp`, I should choose descriptive names like `daysRemaining` or `userInput`. Clear naming makes my code self-explanatory and helps other developers understand what I'm trying to accomplish without needing extra comments.
+
+Chapter 3: Functions
+
+Functions should be small and focused on doing one thing well. When I write functions, I need to keep them short and make sure each one has a single, clear purpose. This makes my code easier to read, test, and fix. Instead of writing one big function that does everything, I should break it down into smaller, manageable pieces.
+
+Chapter 4: Comments
+
+Comments should explain why I'm doing something, not what I'm doing. If my code is written clearly, it should be obvious what it does without comments. I should only add comments when I need to explain the reasoning behind my decisions or provide context that isn't clear from the code itself. Good code reduces the need for comments.
+
+Chapter 6: Objects and Data Structures
+
+This chapter teaches the difference between objects (which hide data and expose behavior) and data structures (which expose data). I need to understand when to use each approach and how to organize my code properly. The key is creating clean boundaries between different parts of my program and knowing when to encapsulate data versus when to make it accessible.
+
+These chapters form the foundation for writing code that is readable, maintainable, and easy for teams to work with.
